@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Route Front-end Course</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="assets/style/style.css" />
+  </head>
+  <body class="bg-dark text-white">
+    <div class="container d-flex flex-column min-vh-100 justify-content-center">
+      <div class="row">
+        <div class="col-12 text-center">
+          <h1 class="header mb-5">Route Front-End Notes & Projects Index</h1>
+          <div class="list-group">
+            <button
+              type="button"
+              class="text-white list-group-item list-group-item-action"
+              data-bs-toggle="modal"
+              data-bs-target="#PDF">
+              <div class="button-content">
+                <i class="fa-solid fa-file-pen"></i>
+                <span>Sessions Notes</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="text-white list-group-item list-group-item-action"
+              data-bs-toggle="modal"
+              data-bs-target="#assignmentsModal">
+              <div class="button-content">
+                <i class="fa-solid fa-list-check"></i>
+                <span> Projects </span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="text-white list-group-item list-group-item-action"
+              data-bs-toggle="modal"
+              data-bs-target="#other">
+              <div class="button-content">
+                <i class="fas fa-question-circle"></i>
+                <span>Other</span>
+              </div>
+            </button>
+            <!-- Add more folders here -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal for PDF Notes -->
+    <div
+      class="modal fade"
+      id="PDF"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="folder1ModalLabel"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="folder1ModalLabel">Sessions Notes:</h5>
+            <button
+              type="button"
+              class="close"
+              data-bs-dismiss="modal"
+              aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <table class="table">
+              <tr>
+                <th>Session</th>
+                <th>Session Topics</th>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/all-sessions.pdf"
+                    >Merged PDF of All Sessions</a
+                  >
+                </td>
+                <td class="text-white">
+                  This PDF contains all the sessions notes in one file.
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-01/PDFs/session-01.pdf"
+                    >Session 1</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>HTML Intro</li>
+                    <li>SEO</li>
+                    <li>Images</li>
+                    <li>Links</li>
+                    <li>Tables</li>
+                    <li>Lists</li>
+                    <li>Some HTML attributes</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-02/PDFs/session-02.pdf"
+                    >Session 2</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Forms</li>
+                    <li>Form attributes</li>
+                    <li>Input elements & attributes</li>
+                    <li>Input types</li>
+                    <li>HTML Markup Validation</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-03/PDFs/session-03.pdf"
+                    >Session 3</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>CSS Intro</li>
+                    <li>Placing CSS Code</li>
+                    <li>CSS Selectors</li>
+                    <li>Calculating Specificiy</li>
+                    <li>Block & Inline Elements</li>
+                    <li>Replaced Elements</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <!-- 
+              <tr>
+                <td>
+                  <a href="sessions/practice-01/notes/PDFs/practice-01.pdf">
+                      Practice Session 1
+                  </a>
+                </td>
+                <td class="text-white"></td>
+              </tr>
+              -->
+
+              <tr>
+                <td>
+                  <a href="sessions/session-04/PDFs/session-04.pdf"
+                    >Session 4</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Float & Clear</li>
+                    <li>Margin & Padding</li>
+                    <li>Margin Collapse Problem</li>
+                    <li>Some CSS Font Properties</li>
+                    <li>Using External Fonts</li>
+                    <li>Background Property</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-05/PDFs/session-05.pdf"
+                    >Session 5 (Not Final Version)</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Border & Border Types</li>
+                    <li>CSS Sprites</li>
+                    <li>Background Clip</li>
+                    <li>Viewport Units</li>
+                    <li>Positioning in CSS</li>
+                    <li>Stacking Context</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-06/PDFs/session-06.pdf"
+                    >Session 6</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Box Sizing</li>
+                    <li>Hover Psuedo Class</li>
+                    <li>Transition</li>
+                    <li>Transform</li>
+                    <li>Overflow</li>
+                    <li>IFrames</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-07/PDFs/session-07.pdf"
+                    >Session 7 (NFV)</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Shadow</li>
+                    <li>Gradient</li>
+                    <li>Before and After pseudo-elements</li>
+                    <li>Animation</li>
+                    <li>media queries</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-08/PDFs/session-08.pdf"
+                    >Session 8 (NFV)</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Flex Box & Its Properties</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-09/PDFs/session-09.pdf"
+                    >Session 9</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Grid Layout & Its Properties</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-10/PDFs/session-10.pdf"
+                    >Session 10</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Psuedo Classes</li>
+                    <li>CSS Combinators</li>
+                    <li>Extra CSS Selectors</li>
+                    <li>Scroll Behavior</li>
+                    <li>Object Fit</li>
+                    <li>Nesting Selectors</li>
+                    <li>!important</li>
+                    <li>Inherit and Initial</li>
+                    <li>Solving Compatibility Issues</li>
+                    <li>Semantic HTML</li>
+                    <li>Font Awesome Icons</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-11/PDFs/session-11.pdf"
+                    >Session 11 (NFV)</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>rem & em Units</li>
+                    <li>Calc Function</li>
+                    <li>Bootstrap Intro</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-12/PDFs/session-12.pdf"
+                    >Session 12</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Bootstrap Cont.</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-13/PDFs/session-13.pdf"
+                    >Session 13 (NFV)</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Meta tags for SEO</li>
+                    <li>SVG</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-14/PDFs/session-14.pdf"
+                    >Session 14 (NFV)</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Lighthouse in DevTools</li>
+                    <li>Video & Audio Tags</li>
+                    <li>JS Intro</li>
+                    <li>Placing JS Code</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-15/PDFs/session-15.pdf"
+                    >Session 15</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Operators in JS</li>
+                    <li>Conditional Statements</li>
+                    <li>Truthy & Falsy Values</li>
+                    <li>Loops in JS</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-16/PDFs/session-16.pdf"
+                    >Session 16 (NFV)</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>JS Implicit Type Conversion</li>
+                    <li>Functions in JS</li>
+                    <li>Return in Functions</li>
+                    <li>Function Types</li>
+                    <li>Hoisting</li>
+                    <li>Important Interview Questions</li>
+                    <li>Scope</li>
+                    <li>Self Invoking Functions Expression (IIFE)</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-17/PDFs/session-17.pdf"
+                    >Session 17</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Objects</li>
+                    <li>JS Built-in Objects</li>
+                    <li>Arrays</li>
+                    <li>Functional Programming in JS</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-18/PDFs/session-18.pdf"
+                    >Session 18</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Built-in Array Methods</li>
+                    <li>CRUD Intro</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-19/PDFs/session-19.pdf"
+                    >Session 19</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>CRUD Cont.</li>
+                    <li>Local Storage</li>
+                    <li>Session Storage</li>
+                    <li>Storing and Retrieving Objects</li>
+                    <li>Accepting File Inputs</li>
+                    <li>String Methods</li>
+                    <li>Searching in CRUD System</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-20/PDFs/session-20.pdf"
+                    >Session 20</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>DOM</li>
+                    <li>Selecting Elements in DOM</li>
+                    <li>Event Listeners</li>
+                    <li>Event Object</li>
+                    <li>Common Events</li>
+                    <li>Changing Styles With JS</li>
+                    <li>Get, Set, and Remove Attributes</li>
+                    <li>ClassList</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-21/PDFs/session-21.pdf"
+                    >Session 21</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Image Slider Example</li>
+                    <li>Event Propagation</li>
+                    <li>Regex</li>
+                    <li>Conditional Operator (Ternary Operator)</li>
+                    <li>Safe Navigation Operator</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-22/PDFs/session-22.pdf"
+                    >Session 22</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>innerHTML and innerText</li>
+                    <li>Creating Elements</li>
+                    <li>Appending & Prepending Elements (Child)</li>
+                    <li>Add Element Before or After Another (Sibling)</li>
+                    <li>DOM Traversal</li>
+                    <li>NodeList VS HTML Collection</li>
+                    <li>Browser Object Model (BOM)</li>
+                    <li>DOM VS BOM</li>
+                    <li>BOM Methods & Properties</li>
+                    <li>API</li>
+                    <li>JSON</li>
+                    <li>Free APIs</li>
+                    <li>Terms Related to APIs</li>
+                    <li>How to Use an API</li>
+                    <li>Displaying Data from an API</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-23/PDFs/session-23.pdf"
+                    >Session 23</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Synchrounous & Asynchronous Code</li>
+                    <li>How JavaScript Works</li>
+                    <li>
+                      Execution stack, Event Loop, Callback Queue, and Web API
+                    </li>
+                    <li>Controlling Code Execution Flow</li>
+                    <li>Callback & Callback Hell</li>
+                    <li>Promise & Promise Methods</li>
+                    <li>Async & Await</li>
+                    <li>Fetch API</li>
+                    <li>Handling Errors</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-24/PDFs/session-24.pdf"
+                    >Session 24</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>"use strict"</li>
+                    <li>let and const</li>
+                    <li>Default Parameter Value</li>
+                    <li>Template Literal</li>
+                    <li>Destructuring Assignment</li>
+                    <li>Arrow Functions</li>
+                    <li>this Keyword</li>
+                    <li>Set</li>
+                    <li>Map</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-25/PDFs/session-25.pdf"
+                    >Session 25</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Spread Operator</li>
+                    <li>Spread in Arrays</li>
+                    <li>Spread in Objects</li>
+                    <li>Rest Parameter</li>
+                    <li>Shallow Copy vs Deep Copy</li>
+                    <li>Shallow Copy</li>
+                    <li>Deep Copy</li>
+                    <li>Deep Copy Using `JSON.parse` and `JSON.stringify`</li>
+                    <li>Deep Copy Using `structuredClone`</li>
+                    <li>Higher-Order Functions</li>
+                    <li>`forEach`</li>
+                    <li>`map`</li>
+                    <li>`filter`</li>
+                    <li>`reduce`</li>
+                    <li>`find`</li>
+                    <li>Prototype</li>
+                    <li>Prototypal Inheritance</li>
+                    <li>`Object`</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-26/PDFs/session-26.pdf"
+                    >Session 26</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Higher Order Functions</li>
+                    <li>Prototype</li>
+                    <li>Object Oriented Programming (OOP)</li>
+                    <li>Class based OOP</li>
+                    <li>Prototype based OOP</li>
+                    <li>Constructor Functions</li>
+                    <li>Sugar Syntax</li>
+                    <li>Main OOP Concepts</li>
+                    <li>Inheritance</li>
+                    <li>Polymorphism</li>
+                    <li>Access Modifiers</li>
+                    <li>Modules</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-27/PDFs/session-27.pdf"
+                    >Session 27</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Revision</li>
+                    <li>JQuery</li>
+                    <li>Library vs Framework</li>
+                    <li>Why JQuery?</li>
+                    <li>How to use JQuery?</li>
+                    <li>Selecting elements</li>
+                    <li>Effects</li>
+                    <li>Effects With Callbacks</li>
+                    <li>Custom Effects With `animate()`</li>
+                    <li>DOM Manipulation With JQuery</li>
+                    <li>Get and Set</li>
+                    <li>Add and Remove</li>
+                    <li>Traversing</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-28/PDFs/session-28.pdf"
+                    >Session 28</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>Example Website</li>
+                    <li>Event Functions</li>
+                    <li>Getting Element Offset</li>
+                    <li>Getting Element Height</li>
+                    <li>Scrolling with jQuery</li>
+                    <li>Scroll Events</li>
+                    <li>Page Load Events</li>
+                    <li>Package Manager (npm)</li>
+                    <li>Installing Packages</li>
+                    <li>Managing Package Versions</li>
+                    <li>Closure in JavaScript</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-29/PDFs/session-29.pdf"
+                    >Session 29</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>NPM Continued</li>
+                    <li>Bundlers (e.g., Webpack)</li>
+                    <li>devDependencies</li>
+                    <li>Installing devDependencies with `-D` flag</li>
+                    <li>Tailwind CSS</li>
+                    <li>Utility-first CSS framework</li>
+                    <li>Tailwind UI</li>
+                    <li>Performance benefits</li>
+                    <li>Installation via CLI</li>
+                    <li>Configuration (`tailwind.config.js`)</li>
+                    <li>Customizing colors</li>
+                    <li>Customizing spacing</li>
+                    <li>Width and height classes</li>
+                    <li>Hover, focus, and active states</li>
+                    <li>Valid and invalid input styling</li>
+                    <li>Required and disabled input styling</li>
+                    <li>First and last child styling</li>
+                    <li>Even and odd child styling</li>
+                    <li>Group hover effects</li>
+                    <li>Peer hover effects</li>
+                    <li>Container for responsive design</li>
+                    <li>Background customization</li>
+                  </ol>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="sessions/session-30/PDFs/session-30.pdf"
+                    >Session 30</a
+                  >
+                </td>
+                <td class="text-white">
+                  <ol>
+                    <li>CSS Layers</li>
+                    <li>Defining Layers with `@layer` Directive</li>
+                    <li>Order of Layers</li>
+                    <li>CSS Rules Outside Layers</li>
+                    <li>Layer & `!important`</li>
+                    <li>Layers in Tailwind CSS</li>
+                    <li>`@tailwind` Directives</li>
+                    <li>Adding Styles to Existing Layers</li>
+                    <li>Creating New Utility Classes</li>
+                    <li>`@apply` Directive</li>
+                    <li>`@config` Directive</li>
+                    <li>`theme()`, `screens()` Functions</li>
+                    <li>Responsive Tailwind Example</li>
+                    <li>Custom Screen Sizes</li>
+                    <li>Arbitrary Values</li>
+                    <li>Dark Mode</li>
+                    <li>Tailwind Plugins</li>
+                    <li>Some Tailwind Utilities</li>
+                  </ol>
+                </td>
+              </tr>
+            </table>
+            <!-- Add more links here -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal for Assignments -->
+    <div
+      class="modal fade"
+      id="assignmentsModal"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="assignmentsModalLabel"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="assignmentsModalLabel">Projects:</h5>
+            <button
+              type="button"
+              class="close"
+              data-bs-dismiss="modal"
+              aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th scope="col">Assignment</th>
+                  <th scope="col">Code</th>
+                  <th scope="col">Preview</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- <tr>
+                  <td scope="row">
+                    <a
+                      href="https://drive.google.com/drive/folders/1gP84y_LeG35QIv_VUyUFko5uqpG3ctfw"
+                      >Misr Travel</a
+                    >
+                  </td>
+                  <td>
+                    <a
+                      href="https://github.com/MohamedEmary/route-frontend/blob/main/assignments/01-misr-travel/misr-travel.html"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="assignments/01-misr-travel/misr-travel.html"
+                      >Preview</a
+                    >
+                  </td>
+                </tr> -->
+
+                <!-- <tr>
+                  <td scope="row">
+                    <a
+                      href="https://drive.google.com/drive/folders/1yzVbd5TRD3O7VbtU-xhobyNRLL4HmLG5"
+                      >Form</a
+                    >
+                  </td>
+                  <td>
+                    <a
+                      href="https://github.com/MohamedEmary/route-frontend/blob/main/assignments/02-form/form.html"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="assignments/02-form/form.html">Preview</a>
+                  </td>
+                </tr> -->
+
+                <tr>
+                  <td scope="row">
+                    <a href="https://www.engage.veented.com/bakery/">Bakery</a>
+                  </td>
+                  <td>
+                    <a
+                      href="https://github.com/MohamedEmary/route-frontend/tree/main/assignments/03-bakery/"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="assignments/03-bakery/bakery.html">Preview</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <a href="https://routeegy.github.io/Fokir/">Fokir</a>
+                  </td>
+                  <td>
+                    <a
+                      href="https://github.com/MohamedEmary/route-frontend/tree/main/assignments/04-fokir/"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="assignments/04-fokir/index.html">Preview</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <a href="https://routeegy.github.io/Mealify/">Mealify</a>
+                  </td>
+                  <td>
+                    <a
+                      href="https://github.com/MohamedEmary/route-frontend/tree/main/assignments/05-mealify/"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="assignments/05-mealify/index.html">Preview</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <a href="https://grid-masterclass.webflow.io/">Grid</a>
+                  </td>
+                  <td>
+                    <a
+                      href="https://github.com/MohamedEmary/route-frontend/tree/main/assignments/06-grid/"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="assignments/06-grid/index.html">Preview</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <a href="https://routeegy.github.io/Devfolio/">Devfolio</a>
+                  </td>
+                  <td>
+                    <a
+                      href="https://github.com/MohamedEmary/route-frontend/tree/main/assignments/07-devFolio/"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="assignments/07-devFolio/index.html">Preview</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <a href="https://bit.ly/46yF4FD">JS Problem Solving</a>
+                  </td>
+                  <td>
+                    <a
+                      href="https://raw.githubusercontent.com/MohamedEmary/route-frontend/main/assignments/08-js-problems/script.js"
+                      >Code</a
+                    >
+                  </td>
+                  <td></td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <a href="https://goodreads.com/quotes">Quotes</a>
+                  </td>
+                  <td>
+                    <a
+                      href="https://github.com/MohamedEmary/route-frontend/tree/main/assignments/09-quotes/"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="assignments/09-quotes/index.html">Preview</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <a href="https://routeegy.github.io/Daniels/">Daniels</a>
+                  </td>
+                  <td>
+                    <a
+                      href="https://github.com/MohamedEmary/route-frontend/tree/main/assignments/10-daniels/"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="assignments/10-daniels/index.html">Preview</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <a href="https://routeacademy.github.io/Bookmarker/"
+                      >Bookmarker</a
+                    >
+                  </td>
+                  <td>
+                    <a
+                      href="https://github.com/MohamedEmary/route-frontend/tree/main/assignments/11-bookmarker/"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="assignments/11-bookmarker/index.html">Preview</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <a href="https://smart-login.netlify.app/">Login System</a>
+                  </td>
+                  <td>
+                    <a
+                      href="https://github.com/MohamedEmary/route-frontend/tree/main/assignments/12-login-system/"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="assignments/12-login-system/index.html">Preview</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <p>Data Visualization</p>
+                  </td>
+                  <td>
+                    <a href="https://github.com/MohamedEmary/data-visualization"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="https://jobfair-task-w6uv.vercel.app/">Preview</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <p>Game Over</p>
+                  </td>
+                  <td>
+                    <a href="https://github.com/MohamedEmary/game-over">Code</a>
+                  </td>
+                  <td>
+                    <a href="https://game-over-ivory.vercel.app/">Preview</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <p>Todo App</p>
+                  </td>
+                  <td>
+                    <a href="https://github.com/MohamedEmary/todo-app">Code</a>
+                  </td>
+                  <td>
+                    <a href="https://todo-app-wine-tau.vercel.app/">Preview</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td scope="row">
+                    <p>E-Commerce</p>
+                  </td>
+                  <td>
+                    <a href="https://github.com/MohamedEmary/ecommerce">Code</a>
+                  </td>
+                  <td>
+                    <a href="https://ecommerce-nine-ivory-88.vercel.app/"
+                      >Preview</a
+                    >
+                  </td>
+                </tr>
+
+                <!-- <tr>
+                  <td scope="row">
+                    <p>React Intro</p>
+                  </td>
+                  <td>
+                    <a href="https://github.com/MohamedEmary/react-intro"
+                      >Code</a
+                    >
+                  </td>
+                  <td>
+                    <a href="https://mohamedemary.github.io/react-intro/"
+                      >Preview</a
+                    >
+                  </td>
+                </tr> -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal for Other -->
+    <div
+      class="modal fade"
+      id="other"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="otherModalLabel"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="otherModalLabel">Other:</h5>
+            <button
+              type="button"
+              class="close"
+              data-bs-dismiss="modal"
+              aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <ul>
+              <!-- Add your links here -->
+              <li>
+                <a href="https://github.com/MohamedEmary/route-frontend"
+                  >GitHub Repository</a
+                >
+              </li>
+              <li>
+                <a href="https://raindrop.io/Spark71/route-academy-42311434"
+                  >Shared Links Page</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="footer bg-body-secondary mt-auto py-1">
+      <div class="container text-center">
+        <span>Made by Mohamed Emary</span>
+        <a
+          href="https://github.com/MohamedEmary/route-frontend"
+          class="github-link">
+          <i class="fa-fw fab fa-github"></i>
+        </a>
+      </div>
+    </footer>
+    <script>
+      window.onload = function () {
+        var anchors = document.getElementsByTagName("a");
+        for (var i = 0; i < anchors.length; i++) {
+          anchors[i].setAttribute("target", "_blank");
+          anchors[i].setAttribute("rel", "noopener noreferrer");
+        }
+      };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
